@@ -1,0 +1,10 @@
+pandas
+numpy
+networkx
+matplotlib
+rank_bm25
+langchain-google-genai
+python-dotenv
+fastapi
+uvicorn
+google-genai
